@@ -12,10 +12,9 @@ export const PROFILE: Profile = {
   linkedinUrl: 'https://www.linkedin.com/in/abin-vinod',
   linkedinLabel: 'linkedin.com/in/abin-vinod',
   resumeUrl: 'assets/Abin_Vinod_Resume.pdf',
-  // Short facts shown as chips under the intro. Update the 485 one once it's lodged.
+  // Short facts shown as chips under the intro.
   availability: [
-    'Subclass 500 · full working rights',
-    'Applying for 485 in Jan 2027 · valid 3 years',
+    'Subclass 485 · full working rights',
     'Open to relocating in Australia',
   ],
 };
